@@ -1,4 +1,3 @@
-#include "raylib.h"
 #include "Location.h"
 #include <iostream>
 #include <string>
@@ -17,6 +16,8 @@ class Player{
     int GetSanity();
     vector<string> GetInv();
     Location* GetCurrLoc();
+
+    void ShowStats();
 
 
     private:
