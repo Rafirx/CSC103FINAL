@@ -4,12 +4,19 @@ void Player::SetSanity(int sanityLvl){
     sanity = sanityLvl;
 }
 
+// increase sanity and decrease sanity functions make sure sanity never exceeds 100 or gets less than 0
 void Player::IncreaseSanity(int sanityInc){
     sanity += sanityInc;
+    if (sanity > 100){
+        sanity = 100;
+    } 
 }
 
 void Player::DecreaseSanity(int sanityDec){
     sanity -= sanityDec;
+    if (sanity < 0){
+        sanity = 0;
+    } 
 }
 
 void Player::AddToInv(string item){
@@ -32,18 +39,11 @@ Location* Player::GetCurrLoc(){
     return currLoc;
 }
 
-void Player::ShowStats(){
-    cout << endl;
-    cout << "Sanity: " << sanity << endl;
-    cout << endl;
-    cout << "Inventory: " << endl;
-    if(inventory.size() != 0){
-        for (int i = 0; i < inventory.size(); i++){
-            cout << i + 1 << ". " << inventory.at(i) << endl;
+bool Player::HasItem(string item){
+    for (int i = 0; i < inventory.size(); i++){
+        if (inventory.at(i) == item) {
+            return true;
         }
-    } else {
-        cout << "Nothing in inventory." << endl;
     }
-    cout << endl;
-    
+    return false;
 }

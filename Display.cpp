@@ -10,7 +10,7 @@
 //   - Code written with help from Claude (Anthropic AI), and edited by me.
 
 #include "Display.h"
-#include "Player.h"     // Player.h already includes Location.h (peer 1)
+#include "Player.h"     // Player.h already includes Location.h 
 #include "Story.h"      // story text and ASCII art functions
 #include <iostream>
 #include <string>

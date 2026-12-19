@@ -1,4 +1,3 @@
-// part incomplete waiting for peer's code
 #ifndef DISPLAY_H
 #define DISPLAY_H
 

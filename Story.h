@@ -1,7 +1,7 @@
 // =====================================================================
 // Declares the story and ASCII art functions (written in Story.cpp
 // and AsciiArt.cpp). Everything is looked up by the LOCATION NAME that
-// Person A passes to SetLocName(), for example "foyer" or "morgue".
+// main.cpp passes to SetLocName(), for example "foyer" or "morgue".
 // =====================================================================
 
 #ifndef STORY_H
