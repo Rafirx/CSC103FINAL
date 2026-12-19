@@ -4,8 +4,8 @@
 #include "Story.h"
 #include <iostream>
 #include <string>
-#include <cstdlib>   // rand, srand
-#include <ctime>     // time
+#include <cstdlib>   
+#include <ctime>    
 using namespace std;
 
 // Adds one choice to a location and the place it leads to so the two vectors in Location stay matched up
