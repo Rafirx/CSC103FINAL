@@ -205,14 +205,14 @@ int main() {
 
         PrintChoices(loc);
 
-        int choice = AskChoice((int)loc->GetChoices().size());
+        int choice = AskChoice(loc->GetChoices().size());
 
         // -2 means the player typed i: show status, then ask again
         while (choice == -2) {
             PrintStatus(player);
             PrintLocation(loc);
             PrintChoices(loc);
-            choice = AskChoice((int)loc->GetChoices().size());
+            choice = AskChoice(loc->GetChoices().size());
         }
 
         // the chained door needs the key

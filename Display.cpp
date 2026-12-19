@@ -57,7 +57,7 @@ void PrintChoices(Location* loc) {
     vector<string> choices = loc->GetChoices();
 
     cout << endl;
-    for (int i = 0; i < (int)choices.size(); i++) {
+    for (int i = 0; i < choices.size(); i++) {
         cout << (i + 1) << ". " << choices[i] << endl;
     }
 }
@@ -74,9 +74,9 @@ void PrintStatus(Player& p) {
     if (items.size() == 0) {
         cout << "(empty)";
     }
-    for (int i = 0; i < (int)items.size(); i++) {
+    for (int i = 0; i < items.size(); i++) {
         cout << items[i];
-        if (i < (int)items.size() - 1) {
+        if (i < items.size() - 1) {
             cout << ", ";                 // comma between items
         }
     }
